@@ -1,0 +1,12 @@
+@font-face {
+    font-family: "Mistery Quest" ;
+    src: url("../assets/fonts/MysteryQuest-Regular.ttf");
+           }
+
+
+P{
+  font-family: "Mystery Quest", system-ui;
+  font-weight: 400%;
+  font-style: bold;
+ }
+
